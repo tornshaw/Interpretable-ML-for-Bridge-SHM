@@ -7,7 +7,7 @@
 This repository provides code examples, data-processing scripts, and model interpretation tools used for building an interpretable machine learning framework that quantifies the effects of environmental and operational variations (EOVs) on long-span bridge responses.
  The framework combines multiple machine learning models with interpretability techniques to analyze the influence of temperature fields and vehicle loads on structural strains in cable-stayed bridges.
 
-![Fig 1](figures/Fig 1.png)
+![Fig 1](figures/Fig_1.png)
 
 ------
 
